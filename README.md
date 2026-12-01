@@ -72,8 +72,8 @@
 - 2021 SW인재페스티벌 우수상
 - 2021 소프트웨어학부 소프트웨어 공모전 총장상
 
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=joeun1005)](https://solved.ac/joeun1005/)
 <!--
+[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=joeun1005)](https://solved.ac/joeun1005/)
 ## More About Me 👀
 <a href="https://joni-dev.tistory.com/"><img src="https://img.shields.io/badge/tistory-EC4815?style=flat-square&logo=tistory&logoColor=000000"/></a>
 -->
